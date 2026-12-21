@@ -17,4 +17,4 @@ git checkout "$RELEASE_BRANCH"
 
 git checkout "v$RELEASE_VERSION"
 
-./mvnw clean deploy -Ppublish -DskipTests --no-transfer-progress
+./mvnw clean deploy -P release -DskipTests --no-transfer-progress
